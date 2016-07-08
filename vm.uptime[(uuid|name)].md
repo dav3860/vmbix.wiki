@@ -1,0 +1,1 @@
+Returns the uptime in seconds of a virtual machine. This is not very relevant due to a bug related to VMotions.
