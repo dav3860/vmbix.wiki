@@ -1,0 +1,1 @@
+Returns the number of hosts in maintenance of cluster.
