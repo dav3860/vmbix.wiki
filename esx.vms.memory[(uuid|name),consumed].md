@@ -1,0 +1,1 @@
+Returns the virtual machines consumed memory usage of an ESX host.
