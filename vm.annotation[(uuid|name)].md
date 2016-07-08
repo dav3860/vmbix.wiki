@@ -1,0 +1,1 @@
+Returns the annotation of a virtual machine.
