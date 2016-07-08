@@ -1,0 +1,1 @@
+Returns the name of a virtual machine (useful if it is referenced by its UUID).
