@@ -1,0 +1,1 @@
+Returns the guest OS hostname of a virtual machine.
