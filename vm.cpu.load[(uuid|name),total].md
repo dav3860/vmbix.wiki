@@ -1,0 +1,1 @@
+Returns the total CPU of a virtual machine in MHz
