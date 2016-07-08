@@ -1,4 +1,4 @@
-Returns a JSON-formatted array of virtual mchines for use with Zabbix Low-Level Discovery, eg :
+Returns a JSON-formatted array of virtual machines for use with Zabbix Low-Level Discovery, eg :
 
 ```
 vm.discovery[*]
