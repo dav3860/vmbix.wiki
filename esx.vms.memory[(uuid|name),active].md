@@ -1,0 +1,1 @@
+Returns the virtual machines private memory usage of an ESX host.
