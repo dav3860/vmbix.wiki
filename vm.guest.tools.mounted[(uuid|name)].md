@@ -1,0 +1,1 @@
+Returns 1 if the VM Tools installer is mounted in a virtual machine, else 0.
