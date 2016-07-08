@@ -1,0 +1,1 @@
+Returns the total CPU resources of an ESX host.
