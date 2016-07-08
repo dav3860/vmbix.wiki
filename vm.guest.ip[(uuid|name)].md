@@ -1,0 +1,1 @@
+Returns the guest OS IP address of a virtual machine.
