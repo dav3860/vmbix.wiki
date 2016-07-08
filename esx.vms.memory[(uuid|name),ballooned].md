@@ -1,0 +1,1 @@
+Returns the virtual machines ballooned memory usage of an ESX host.
