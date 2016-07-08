@@ -1,0 +1,1 @@
+Returns the number of CPU cores of a VM.
