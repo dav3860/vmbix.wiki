@@ -1,0 +1,1 @@
+Returns the virtual machines compressed memory usage of an ESX host.
