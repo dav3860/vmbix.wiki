@@ -1,0 +1,1 @@
+Returns 1 if a datastore is local (local ESX disks).
