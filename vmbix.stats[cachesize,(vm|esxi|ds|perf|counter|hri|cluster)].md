@@ -1,0 +1,1 @@
+Returns the size of each VmBix cache.
