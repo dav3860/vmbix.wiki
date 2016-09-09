@@ -1,0 +1,1 @@
+Returns the size of the VmBix connection queue.
